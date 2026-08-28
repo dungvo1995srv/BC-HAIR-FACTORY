@@ -2097,3 +2097,34 @@ textarea.form-control {
     stroke-dashoffset: -136px;
   }
 }
+
+/* Factory Statistics */
+.factory-stat {
+	padding: 10px 0;
+}
+
+.factory-stat h3 {
+	font-family: "Barlow Condensed", sans-serif;
+	font-size: 46px;
+	font-weight: 600;
+	line-height: 1;
+	color: #bf925b;
+	margin-bottom: 10px;
+}
+
+.factory-stat p {
+	font-size: 14px;
+	color: #fff;
+	margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+	.factory-stat h3 {
+		font-size: 38px;
+	}
+
+	.factory-stat p {
+		font-size: 12px;
+	}
+}
+
