@@ -10782,30 +10782,60 @@ san pham con */
   position: absolute; top: 16px; right: 24px; border: 0; background: none;
   color: #fff; font-size: 40px; cursor: pointer;
 }
-/* Chỉ hiện phần video của Instagram */
+/* ===== Khung video Instagram ===== */
+.ig-frame {
+  display: inline-block;
+  position: relative;
+  margin: 0;
+  padding: 12px 12px 0;
+  border: 1px solid rgba(201,150,90,.55);
+  background: linear-gradient(160deg, #211b15, #0d0d0d);
+  transition: transform .4s, box-shadow .4s, border-color .4s;
+}
+/* 4 góc vàng */
+.ig-frame::before,
+.ig-frame::after {
+  content: '';
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border: 2px solid #e0bd7f;
+  pointer-events: none;
+  transition: width .4s, height .4s;
+}
+.ig-frame::before { top: -7px; left: -7px; border-right: 0; border-bottom: 0; }
+.ig-frame::after { right: -7px; bottom: -7px; border-left: 0; border-top: 0; }
+.ig-frame:hover {
+  transform: translateY(-8px);
+  border-color: #c9965a;
+  box-shadow: 0 18px 40px rgba(201,150,90,.25);
+}
+.ig-frame:hover::before,
+.ig-frame:hover::after { width: 60px; height: 60px; }
+.ig-frame figcaption {
+  padding: 12px 0 14px;
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  line-height: 1.2;
+  color: #e0bd7f;
+}
+/* Phần cắt video: nhỏ hơn video vài pixel để không lộ viền */
 .ig-card {
   position: relative;
-  width: 240px;
-  height: 424px;
-  margin: 0 auto;
+  width: 224px;
+  height: 398px;
   overflow: hidden;
-  border: 1px solid #c9965a;
-  border-radius: 8px;
   background: #000;
-  transition: transform .4s, box-shadow .4s;
-}
-.ig-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 16px 34px rgba(201,150,90,.3);
 }
 .ig-card iframe {
   position: absolute;
-  top: -55px;      /* che phần tên tài khoản */
-  left: -51px;     /* che viền đen hai bên */
+  top: -58px;
+  left: -52px;
   width: 340px;
-  height: 800px;   /* phần like, bình luận bị cắt ở dưới */
+  height: 800px;
+  max-width: none;
   border: 0;
 }
 @media (min-width: 1200px) {
-  .ig-card { zoom: 1.35; }  /* phóng to trên màn hình lớn */
+  .ig-card { zoom: 1.35; }
 }

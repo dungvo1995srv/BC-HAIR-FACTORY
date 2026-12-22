@@ -108,29 +108,34 @@
 			</div>
 		</div>
 		<div class="row justify-content-center">
-	<div class="col-md-4 mb-4 ftco-animate">
-		<div class="ig-card">
-			<iframe src="https://www.instagram.com/reel/Ddf5_WQoiqb/embed/" title="Our Factory" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+			<div class="col-lg-4 col-md-8 mb-5 text-center ftco-animate">
+				<figure class="ig-frame">
+					<div class="ig-card">
+						<iframe src="https://www.instagram.com/reel/Ddf5_WQoiqb/embed/" title="Our Factory" scrolling="no" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+					</div>
+					<figcaption>Our Factory</figcaption>
+				</figure>
+			</div>
+			<div class="col-lg-4 col-md-8 mb-5 text-center ftco-animate">
+				<figure class="ig-frame">
+					<div class="ig-card">
+						<iframe src="https://www.instagram.com/reel/DZrFj4IvZV-/embed/" title="Our Production" scrolling="no" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+					</div>
+					<figcaption>Our Production</figcaption>
+				</figure>
+			</div>
+			<div class="col-lg-4 col-md-8 mb-5 text-center ftco-animate">
+				<figure class="ig-frame">
+					<div class="ig-card">
+						<iframe src="https://www.instagram.com/reel/DY1k00SvBEE/embed/" title="Our Hair Quality" scrolling="no" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+					</div>
+					<figcaption>Our Hair Quality</figcaption>
+				</figure>
+			</div>
 		</div>
-	</div>
-	<div class="col-md-4 mb-4 ftco-animate">
-		<div class="ig-card">
-			<iframe src="https://www.instagram.com/reel/DZrFj4IvZV-/embed/" title="Our Production" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
-		</div>
-	</div>
-	<div class="col-md-4 mb-4 ftco-animate">
-		<div class="ig-card">
-			<iframe src="https://www.instagram.com/reel/DY1k00SvBEE/embed/" title="Our Hair Quality" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
-		</div>
-	</div>
-</div>
 	</div>
 </section>
 
-<div class="video-modal" id="video-modal">
-	<button type="button" class="video-modal-close" aria-label="Close">&times;</button>
-	<video controls playsinline></video>
-</div>
 	<!-- <section class="services-section-about ftco-section">
 		<div class="container">
 			<div class="row justify-content-center pb-3">
@@ -415,28 +420,6 @@
 				stroke="#F96D00" />
 		</svg></div>
 
-	<script>
-(function () {
-	var modal = document.getElementById('video-modal');
-	var video = modal.querySelector('video');
-	function closeModal() {
-		video.pause();
-		video.removeAttribute('src');
-		video.load();
-		modal.classList.remove('open');
-	}
-	document.querySelectorAll('.video-card').forEach(function (card) {
-		card.addEventListener('click', function () {
-			video.src = card.dataset.video;
-			modal.classList.add('open');
-			video.play().catch(function () {});
-		});
-	});
-	modal.querySelector('.video-modal-close').addEventListener('click', closeModal);
-	modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
-	document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
-})();
-</script>
 	<script src="js/jquery.min.js"></script>
 	<script src="js/jquery-migrate-3.0.1.min.js"></script>
 	<script src="js/popper.min.js"></script>
