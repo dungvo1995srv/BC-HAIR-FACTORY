@@ -1,4 +1,3 @@
-
 :root {
   --blue: #007bff;
   --indigo: #6610f2;
@@ -10704,4 +10703,28 @@ san pham con */
     font-size: 30px;
     font-family: 'Cormorant Garamond', serif;
     text-transform: uppercase; 
+}
+/* ===== Hero trang chủ ===== */
+.hero-wrap .slider-text .text .hero-welcome {
+  display: block;
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(48px, 7vw, 100px);
+  line-height: 1.1;
+  color: #fff;
+}
+.hero-wrap .slider-text .text h1.hero-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(32px, 7.2vw, 104px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.hero-wrap .slider-text .text .hero-tagline {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(16px, 2vw, 26px);
+  color: #fff;
+  margin-bottom: 28px;
 }
