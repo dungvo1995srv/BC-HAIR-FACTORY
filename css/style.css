@@ -10728,3 +10728,84 @@ san pham con */
   color: #fff;
   margin-bottom: 28px;
 }
+/* ===== Trang About ===== */
+.heading-section .subheading.about-label {
+  font-family: 'Great Vibes', cursive;
+  font-size: 54px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.heading-section h2.about-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(46px, 5.5vw, 76px);
+  font-weight: 400;
+  text-transform: none;
+}
+.about-frame { position: relative; margin: 40px 14px; padding: 10px; border: 1px solid #c9965a; }
+.about-frame::before {
+  content: ''; position: absolute; top: -14px; left: -14px; right: 14px; bottom: 14px;
+  border: 1px solid rgba(201,150,90,.45); pointer-events: none;
+}
+.about-frame .img.img-2 { margin: 0; height: auto; min-height: 560px; }
+@media (max-width: 767.98px) { .about-frame .img.img-2 { min-height: 420px; } }
+
+.video-card {
+  position: relative; display: block; width: 100%; aspect-ratio: 9/14; padding: 8px;
+  background: transparent; border: 1px solid #c9965a; cursor: pointer; overflow: hidden;
+  transition: transform .4s, box-shadow .4s;
+}
+.video-card:hover { transform: translateY(-10px); box-shadow: 0 16px 34px rgba(201,150,90,.3); }
+.video-card video { width: 100%; height: 100%; object-fit: cover; pointer-events: none; transition: transform .6s; }
+.video-card:hover video { transform: scale(1.06); }
+.video-play {
+  position: absolute; top: 50%; left: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px;
+  border: 2px solid #fff; border-radius: 50%; background: rgba(0,0,0,.4);
+}
+.video-play::after {
+  content: ''; position: absolute; top: 20px; left: 26px; border-style: solid;
+  border-width: 12px 0 12px 20px; border-color: transparent transparent transparent #fff;
+}
+.video-card:hover .video-play { background: #c9965a; }
+.video-title {
+  position: absolute; left: 8px; right: 8px; bottom: 8px; padding: 36px 10px 16px;
+  color: #fff; font-size: 18px; background: linear-gradient(transparent, rgba(0,0,0,.8));
+}
+.video-modal {
+  display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 99999;
+  align-items: center; justify-content: center; background: rgba(0,0,0,.92);
+}
+.video-modal.open { display: flex; }
+.video-modal video { max-width: 92vw; max-height: 85vh; }
+.video-modal-close {
+  position: absolute; top: 16px; right: 24px; border: 0; background: none;
+  color: #fff; font-size: 40px; cursor: pointer;
+}
+/* Chỉ hiện phần video của Instagram */
+.ig-card {
+  position: relative;
+  width: 240px;
+  height: 424px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #c9965a;
+  border-radius: 8px;
+  background: #000;
+  transition: transform .4s, box-shadow .4s;
+}
+.ig-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 34px rgba(201,150,90,.3);
+}
+.ig-card iframe {
+  position: absolute;
+  top: -55px;      /* che phần tên tài khoản */
+  left: -51px;     /* che viền đen hai bên */
+  width: 340px;
+  height: 800px;   /* phần like, bình luận bị cắt ở dưới */
+  border: 0;
+}
+@media (min-width: 1200px) {
+  .ig-card { zoom: 1.35; }  /* phóng to trên màn hình lớn */
+}

@@ -27,7 +27,7 @@
 
 	<link rel="stylesheet" href="css/bootstrap-datepicker.css">
 	<link rel="stylesheet" href="css/jquery.timepicker.css">
-
+	<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
 
 	<link rel="stylesheet" href="css/flaticon.css">
 	<link rel="stylesheet" href="css/icomoon.css">
@@ -82,13 +82,13 @@
 		<div class="container">
 			<div class="row">
 				<div class="col-md-6 d-flex">
-					<div class="p-md-5 img img-2 d-flex justify-content-center align-items-center"
-						style="background-image: url(images/about-us/about-us01.png);">
-					</div>
+					<div class="about-frame d-flex w-100 ftco-animate">
+	<div class="img img-2 w-100" style="background-image: url(images/about-us/about-us01.png);"></div>
+</div>
 				</div>
 				<div class="col-md-6 py-md-5 pb-5 wrap-about pb-md-5 ftco-animate">
 					<div class="heading-section mb-4 mt-md-5">
-						<span class="subheading">About Us</span>
+						<span class="subheading about-label">About Us</span>
 						<h2 class="mb-4">BC HAIR FACTORY</h2>
 					</div>
 					<div class="pb-md-5">
@@ -99,7 +99,38 @@
 			</div>
 		</div>
 	</section>
+	<section class="ftco-section about-videos">
+	<div class="container">
+		<div class="row justify-content-center pb-4">
+			<div class="col-md-10 heading-section text-center ftco-animate">
+				<!-- <span class="subheading">Videos</span> -->
+				<h2 class="mb-4 about-script">Discover Our Factory</h2>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+	<div class="col-md-4 mb-4 ftco-animate">
+		<div class="ig-card">
+			<iframe src="https://www.instagram.com/reel/Ddf5_WQoiqb/embed/" title="Our Factory" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+		</div>
+	</div>
+	<div class="col-md-4 mb-4 ftco-animate">
+		<div class="ig-card">
+			<iframe src="https://www.instagram.com/reel/DZrFj4IvZV-/embed/" title="Our Production" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+		</div>
+	</div>
+	<div class="col-md-4 mb-4 ftco-animate">
+		<div class="ig-card">
+			<iframe src="https://www.instagram.com/reel/DY1k00SvBEE/embed/" title="Our Hair Quality" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+		</div>
+	</div>
+</div>
+	</div>
+</section>
 
+<div class="video-modal" id="video-modal">
+	<button type="button" class="video-modal-close" aria-label="Close">&times;</button>
+	<video controls playsinline></video>
+</div>
 	<!-- <section class="services-section-about ftco-section">
 		<div class="container">
 			<div class="row justify-content-center pb-3">
@@ -384,7 +415,28 @@
 				stroke="#F96D00" />
 		</svg></div>
 
-
+	<script>
+(function () {
+	var modal = document.getElementById('video-modal');
+	var video = modal.querySelector('video');
+	function closeModal() {
+		video.pause();
+		video.removeAttribute('src');
+		video.load();
+		modal.classList.remove('open');
+	}
+	document.querySelectorAll('.video-card').forEach(function (card) {
+		card.addEventListener('click', function () {
+			video.src = card.dataset.video;
+			modal.classList.add('open');
+			video.play().catch(function () {});
+		});
+	});
+	modal.querySelector('.video-modal-close').addEventListener('click', closeModal);
+	modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+	document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+})();
+</script>
 	<script src="js/jquery.min.js"></script>
 	<script src="js/jquery-migrate-3.0.1.min.js"></script>
 	<script src="js/popper.min.js"></script>
