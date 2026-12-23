@@ -1,0 +1,70 @@
+/* ===== TRANG PRODUCT ===== */
+.product-page { background: #0b0b0d; }
+.product-page .ftco_navbar { background: #000 !important; }
+
+.pp-hero { padding: 150px 15px 60px; text-align: center; background: linear-gradient(rgba(0,0,0,.6), #0b0b0d), url("../images/background_weft.webp") center / cover; }
+.pp-hero span { font-family: 'Great Vibes', cursive; font-size: 46px; color: #e6c972; }
+.pp-hero h1 { margin: 0; color: #fff; font-weight: 700; text-transform: uppercase; }
+
+/* Hàng ngang nhóm chính */
+.pp-tabs { position: relative; display: flex; justify-content: center; gap: 12px; padding: 6px 15px 26px; margin-bottom: 30px; overflow-x: auto; border-bottom: 1px solid rgba(230,201,114,.2); }
+.pp-tab { flex: 0 0 140px; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 18px 8px; border: 2px solid transparent; border-radius: 12px; background: rgba(255,255,255,.05); color: #fff; font-weight: 700; transition: .3s; }
+.pp-tab img { width: 58px; }
+.pp-tab:hover { color: #e6c972; border-color: #e6c972; transform: translateY(-3px); }
+.pp-tab.active { color: #e6c972; border-color: #e6c972; background: rgba(230,201,114,.1); }
+
+/* Bố cục: cột trái + lưới sản phẩm */
+.pp-layout { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 34px; align-items: start; min-height: 520px; padding-bottom: 80px; }
+.pp-layout.no-side { grid-template-columns: minmax(0, 1fr); }
+.pp-layout.no-side .pp-side { display: none; }
+.pp-side { position: sticky; top: 90px; padding: 20px 0; border: 1px solid rgba(230,201,114,.25); border-radius: 12px; background: #121212; }
+.pp-side h3 { padding: 0 20px 12px; margin: 0; font-size: 18px; color: #e6c972; font-weight: 700; }
+.pp-subs { display: flex; flex-direction: column; }
+.pp-sub { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 20px; color: #ccc; border-left: 3px solid transparent; transition: .25s; }
+.pp-sub:hover { color: #e6c972; padding-left: 26px; }
+.pp-sub.active { color: #e6c972; border-left-color: #e6c972; background: rgba(230,201,114,.1); font-weight: 600; }
+.pp-sub b { font-size: 12px; font-weight: 400; opacity: .7; }
+
+.pp-content h2 { margin-bottom: 22px; font-size: 30px; font-weight: 700; color: #fff; }
+.pp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+.pp-show { animation: pp-in .5s ease both; }
+@keyframes pp-in { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+
+/* Ô sản phẩm (style.css ép button bằng !important nên cần ghi đè) */
+button.pp-card { display: flex; flex-direction: column; padding: 12px; border-radius: 14px; cursor: pointer; text-align: center; background: linear-gradient(180deg, rgba(255,255,255,.06), #000) !important; border: 1px solid rgba(191,146,91,.5) !important; color: #fff !important; transition: transform .3s, box-shadow .3s; }
+button.pp-card:hover { transform: translateY(-6px); border-color: #ffd36b !important; box-shadow: 0 14px 30px rgba(0,0,0,.6); }
+.pp-photo { position: relative; display: block; width: 100%; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 10px; }
+.pp-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.pp-card:hover .pp-photo img { transform: scale(1.08); }
+.pp-photo em { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px; font-style: normal; font-size: 13px; color: #e6c972; background: rgba(0,0,0,.75); opacity: 0; transition: opacity .3s; }
+.pp-card:hover em { opacity: 1; }
+.pp-card strong { margin-top: 12px; font-size: 17px; }
+.pp-card small { color: #aaa; }
+.pp-empty { grid-column: 1 / -1; padding: 60px 20px; text-align: center; color: #eee; border: 1px dashed rgba(230,201,114,.45); border-radius: 14px; }
+.pp-empty img { width: 80px; margin-bottom: 18px; opacity: .8; }
+.pp-empty a, .pp-contact a { color: #e6c972; }
+.pp-contact a { display: inline-block; margin: 0 10px 8px 0; padding: 8px 18px; border: 1px solid #e6c972; }
+.product-page #modal-media img, .product-page #modal-media video { max-width: 100%; max-height: 65vh; object-fit: contain; }
+.product-page .product-modal.single .nav-btn { display: none; }
+
+@media (max-width: 991.98px) {
+  .pp-hero { padding: 110px 15px 34px; }
+  .pp-hero span { font-size: 36px; }
+  .pp-hero h1 { font-size: 30px; }
+  .pp-tabs { justify-content: flex-start; gap: 8px; margin-bottom: 18px; padding-bottom: 16px; }
+  .pp-tab { flex-basis: 92px; padding: 10px 4px; gap: 6px; font-size: 13px; }
+  .pp-tab img { width: 36px; }
+  .pp-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  /* cột trái chuyển thành hàng vuốt ngang */
+  .pp-side { position: static; padding: 0; border: 0; background: none; min-width: 0; }
+  .pp-side h3 { display: none; }
+  .pp-subs { flex-direction: row; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
+  .pp-sub, .pp-sub:hover { flex: 0 0 auto; padding: 8px 16px; border: 1px solid rgba(230,201,114,.3); border-radius: 30px; }
+  .pp-sub.active { border-color: #e6c972; }
+  .pp-content h2 { font-size: 24px; }
+  .pp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  button.pp-card { padding: 7px; }
+  .pp-card strong { font-size: 14px; }
+  .pp-photo em { display: none; }
+}
+.product-page .pp-content { background: none; }

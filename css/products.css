@@ -1,0 +1,20 @@
+/* Bổ sung cho phần Product - giao diện chính vẫn nằm trong style.css */
+@media (min-width: 992px) {
+  #services > .col-lg-5th { flex: 1 1 0; max-width: 14.28%; padding-left: 8px; padding-right: 8px; }
+  #services .service-item { padding-left: 6px; padding-right: 6px; }
+}
+/* Nhóm có nhiều loại (Weft): 4 ô một hàng, ô đang chọn vẫn nở rộng */
+@media (min-width: 768px) {
+  #content-weft .row.many .sub-service { flex: 0 0 22%; max-width: 22%; padding: 10px; }
+  #content-weft .row.many .sub-service.active { flex: 0 0 34%; max-width: 34%; }
+}
+@media (max-width: 767.98px) {
+  #content-weft .row { gap: 8px; }
+  #content-weft .row .sub-service,
+  #content-weft .row .sub-service.active { flex: 0 0 47%; max-width: 47%; padding: 4px; }
+  #content-weft .sub-service .sub-service-box { height: 130px; padding: 8px; }
+  #content-weft .sub-service .sub-service-box h3 { font-size: 14px; }
+}
+.sub-service-box.pd-noimg { background: #15120f url("../images/Logo_mini_BC.png") center 30% / 64px no-repeat; }
+.pd-empty { max-width: 520px; margin: 30px auto 0; padding: 26px 18px; text-align: center; color: #eee; border: 1px solid rgba(230,201,114,.5); border-radius: 14px; background: rgba(0,0,0,.65); }
+.pd-empty h3, .pd-empty a { color: #e6c972; }
