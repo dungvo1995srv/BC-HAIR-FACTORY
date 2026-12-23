@@ -10268,7 +10268,7 @@ h1, h2, h3, h4, h5, h6 {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("../images/background_weft.png") top center / cover no-repeat;
+  background: url("../images/background_weft.webp") top center / cover no-repeat;
   z-index: 1;
   will-change: background-position;
   background-position: center calc(0px + var(--parallax-offset, 0px));
@@ -10838,4 +10838,53 @@ san pham con */
 }
 @media (min-width: 1200px) {
   .ig-card { zoom: 1.35; }
+}
+/* ===== CHỈ CHO ĐIỆN THOẠI / TABLET (không ảnh hưởng máy tính) ===== */
+@media (max-width: 991.98px) {
+  html, body { overflow-x: hidden; }
+  /* Logo và nút menu cùng 1 hàng */
+  .ftco_navbar > .container { flex-wrap: wrap; align-items: center; }
+  .ftco_navbar .navbar-brand { flex: 1; min-width: 0; margin-right: 8px; font-size: 16px; white-space: nowrap; }
+  .ftco_navbar .navbar-brand .logo { max-height: 42px; }
+  .ftco_navbar .navbar-toggler { flex: 0 0 auto; padding: 6px 4px; font-size: 0 !important; }
+  .ftco_navbar .navbar-toggler .oi { font-size: 22px; }
+}
+@media (max-width: 767.98px) {
+  /* Đầu trang About */
+  .logo-about { display: block; width: 140px; max-width: 45%; height: auto; margin: 0 auto 12px; }
+  .bread-about { font-size: 44px; line-height: 1.1; }
+  .bread-about2 { font-size: 20px; }
+  .hero-wrap.hero-wrap-2,
+  .hero-wrap.hero-wrap-2 .overlay,
+  .hero-wrap.hero-wrap-2 .slider-text { height: 540px !important; }
+
+  /* 5 ô sản phẩm: 2 cột */
+  #services > .col-lg-5th { flex: 0 0 50%; max-width: 50%; padding: 6px; }
+  #services > .col-lg-5th:last-child { margin: 0 auto; }
+  #services .service-item { width: 100%; margin: 0; padding: 14px 8px; }
+  #services .service-item .heading { font-size: 14px; }
+  #services .icon-bc { max-width: 56px; height: auto; }
+
+  /* Why Choose: icon bên trái, chữ bên phải */
+  .ftco-booking .col-lg-5th .services { display: flex !important; align-items: flex-start; width: 100%; margin: 0; padding: 14px 4px; text-align: left !important; }
+  .ftco-booking .col-lg-5th .icon { flex: 0 0 52px; width: 52px; height: auto; margin: 0; }
+  .ftco-booking .col-lg-5th .icon span { font-size: 34px; }
+  .ftco-booking .col-lg-5th .media-body { flex: 1; min-width: 0; padding-left: 14px; }
+  .ftco-booking .col-lg-5th .media-body p { margin: 0; }
+
+  /* Số liệu */
+  .factory-stat { text-align: center; }
+  .factory-stats h3, .factory-stats h3 span { color: #dfc28a; font-size: 34px; }
+
+  /* Video: vuốt ngang */
+  .about-videos .row.justify-content-center:last-child { flex-wrap: nowrap; justify-content: flex-start !important; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; padding-top: 10px; }
+  .about-videos .row:last-child > [class*="col-"] { flex: 0 0 82%; max-width: 82%; scroll-snap-align: center; }
+
+  /* Gallery: 2 cột */
+  .project { width: 100%; }
+  .ftco-gallery-grid > [class*="col-"], .container-fluid > .row.no-gutters > .col-md-6.col-lg-3 { flex: 0 0 50%; max-width: 50%; }
+  .project .text { display: none; }
+}
+@media (max-width: 767.98px) {
+  .hero-wrap { position: relative; }
 }
