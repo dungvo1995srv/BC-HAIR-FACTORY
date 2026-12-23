@@ -1,0 +1,47 @@
+/* ===== TRANG COLOR CHARTS (cùng kiểu phần Product trang Home) ===== */
+.color-page { background: #0b0b0d; }
+.cc-hero { padding: 160px 15px 70px; text-align: center; background: linear-gradient(rgba(0,0,0,.45), rgba(11,11,13,.9)), url("../images/background_weft.webp") center / cover; }
+.cc-hero span { font-family: 'Great Vibes', cursive; font-size: 52px; color: #e6c972; }
+.cc-hero h1 { margin: 0; color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 58px; text-transform: uppercase; }
+.cc-main { padding: 40px 0 90px; background: linear-gradient(rgba(11,11,13,.82), rgba(11,11,13,.92)), url("../images/background_weft.webp") center / cover; }
+.cc-menu { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; }
+.cc-cat { flex: 0 0 210px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 26px 10px 18px; border: 2px solid transparent; border-radius: 12px; background: rgba(0,0,0,.55); box-shadow: 0 8px 20px rgba(0,0,0,.35); color: #fff; font-weight: 700; transition: .3s; }
+.cc-cat img { width: 80px; }
+.cc-cat small { font-weight: 400; color: #bbb; }
+.cc-cat:hover { color: #e6c972; border-color: #e6c972; transform: translateY(-3px); }
+.cc-cat.active { color: #e6c972; border-color: #e6c972; background: rgba(230,201,114,.14); }
+#cc-title { margin: 50px 0 4px; text-align: center; color: #e6c972; font-weight: 700; }
+#cc-note { text-align: center; color: #ddd; margin-bottom: 30px; }
+.cc-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; }
+/* style.css ép button bằng !important nên cần ghi đè */
+button.cc-card { padding: 9px; border-radius: 14px; cursor: pointer; background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(0,0,0,.92)) !important; border: 1px solid rgba(191,146,91,.5) !important; color: #fff !important; animation: cc-in .5s ease both; transition: transform .3s, box-shadow .3s; }
+button.cc-card:hover { transform: translateY(-8px) scale(1.04); border-color: #ffd36b !important; box-shadow: 0 14px 30px rgba(0,0,0,.65); }
+.cc-card img { display: block; width: 100%; aspect-ratio: 4 / 15; object-fit: cover; border-radius: 8px; }
+.cc-card span { display: block; padding: 10px 0 2px; font-weight: 700; }
+@keyframes cc-in { from { opacity: 0; translate: 0 30px; } to { opacity: 1; translate: 0 0; } }
+.cc-empty { grid-column: 1 / -1; padding: 50px 20px; text-align: center; color: #eee; border: 1px dashed rgba(230,201,114,.5); border-radius: 14px; }
+.cc-empty a, .cc-info a { color: #e6c972; }
+
+.cc-modal { display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 99999; align-items: center; justify-content: center; padding: 15px; background: rgba(0,0,0,.93); }
+.cc-modal.open { display: flex; }
+.cc-box { position: relative; text-align: center; color: #fff; }
+.cc-box img { display: block; height: 68vh; max-width: 70vw; object-fit: contain; margin: 0 auto 12px; border: 1px solid #c9965a; border-radius: 10px; }
+.cc-box h3 { color: #e6c972; margin-bottom: 4px; }
+.cc-info a { display: inline-block; margin: 0 6px; }
+.cc-modal button { position: absolute; width: 46px; height: 46px; border-radius: 50%; cursor: pointer; background: rgba(0,0,0,.7) !important; }
+.cc-modal .cc-close { top: 16px; right: 16px; font-size: 28px; }
+.cc-modal .cc-prev { left: 16px; top: 48%; }
+.cc-modal .cc-next { right: 16px; top: 48%; }
+
+@media (max-width: 1199.98px) { .cc-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 991.98px) { .cc-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 767.98px) {
+  .cc-hero { padding: 115px 15px 36px; }
+  .cc-hero span { font-size: 38px; }
+  .cc-hero h1 { font-size: 36px; }
+  .cc-menu { gap: 10px; }
+  .cc-cat { flex-basis: calc(50% - 5px); padding: 14px 4px 10px; font-size: 14px; }
+  .cc-cat img { width: 48px; }
+  .cc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+  button.cc-card { padding: 5px; }
+}

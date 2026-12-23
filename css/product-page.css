@@ -1,6 +1,5 @@
 /* ===== TRANG PRODUCT ===== */
 .product-page { background: #0b0b0d; }
-.product-page .ftco_navbar { background: #000 !important; }
 
 .pp-hero { padding: 150px 15px 60px; text-align: center; background: linear-gradient(rgba(0,0,0,.6), #0b0b0d), url("../images/background_weft.webp") center / cover; }
 .pp-hero span { font-family: 'Great Vibes', cursive; font-size: 46px; color: #e6c972; }
